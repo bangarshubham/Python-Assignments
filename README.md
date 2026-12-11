@@ -1,6 +1,6 @@
 # Python Assignments
 
-This repository contains simple Python assignment programs to advance level programs.
+This repository contains Python assignments covering topics from basic concepts to advanced Python programming.
 
 ## Run
 
