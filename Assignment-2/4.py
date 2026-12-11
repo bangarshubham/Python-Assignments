@@ -11,7 +11,11 @@ a= 10
 b= 10.5
 c= "Hello"
 d= [1, 2, 3]
-print("Size of a:", getsizeof(a))
-print("Size of b:", getsizeof(b))
-print("Size of c:", getsizeof(c))
-print("Size of d:", getsizeof(d))
+
+print("Size of a:", getsizeof(a))  # output : Size of a: 28
+
+print("Size of b:", getsizeof(b))  # output : Size of b: 24
+
+print("Size of c:", getsizeof(c))  # output : Size of c: 55
+
+print("Size of d:", getsizeof(d))  # output : Size of d: 64
