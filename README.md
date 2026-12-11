@@ -1,1 +1,10 @@
-This repository has python assignments from basic to advance.
+# Python Assignments
+
+This repository contains simple Python assignment programs to advance level programs.
+
+## Run
+
+```bash
+python Assignment-2/1.py
+```
+
