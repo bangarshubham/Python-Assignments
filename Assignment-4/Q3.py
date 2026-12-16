@@ -5,3 +5,5 @@ tpl = (10,20,30)
 
 lst[0] = 100
 tpl[0] = 100
+
+# output : TypeError: 'tuple' object does not support item assignment.
